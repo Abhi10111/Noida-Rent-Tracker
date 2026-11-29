@@ -1753,6 +1753,504 @@ const SOCIETIES = [
       },
     ],
   },
+  {
+    id: "jaypee-imperial-court",
+    name: "Jaypee Greens Imperial Court",
+    sector: "Sector 128, Noida",
+    zone: "Noida Expressway",
+    distance: "~9 km",
+    commuteText: "15–18 mins (~9 km)",
+    commuteMid: 17,
+    metro: "Sec 83 Aqua (~3.5 km) / Okhla Bird Sanctuary (~4.5 km)",
+    maintRate: 3.2,
+    maintNote: "~₹3.20/sq.ft. (Wish Town CAM; ~₹8.1k–₹10.4k/mo)",
+    dgAcBackup: true,
+    dgNote: "Yes (Full DG backup; high Wish Town tariff ~₹22–₹26/unit)",
+    strengths: [
+      "Ultra-spacious golf-facing 3BHK layouts (2,539–3,255 sq. ft.) across 3 high-rise towers",
+      "Closest Wish Town cluster to Sector 18 (~15–18 mins signal-free Expressway) & Jaypee/Max Hospital",
+      "Marble flooring, panoramic greens & 2 km golf-side walking track",
+    ],
+    watchOuts: [
+      "Luxury-tier rents (₹76k–₹1.2L base) plus high monthly CAM (~₹8.1k–₹10.4k/mo)",
+      "Residents report no dedicated swimming pool/gym clubhouse & slow FMG upkeep",
+      "No 2.5 BHK layouts (only large 3BHK & 4BHK units)",
+    ],
+    pdfs: [
+      {
+        label: "Imperial Court Main Brochure PDF",
+        url: "https://doc.squareyards.com/ProjectKnowledge/21297-jaypee-imperial-court-main-5544.pdf",
+      },
+      {
+        label: "Alt Brochure PDF",
+        url: "https://housing-is-01.s3.amazonaws.com/6a32315a/cbd2f9c504bb0c68e556255e4b6a468e/original.pdf",
+      },
+    ],
+    cadLinks: [
+      {
+        label: "99acres CAD",
+        url: "https://www.99acres.com/jaypee-greens-imperial-court-floor-plan-sector-128-noida-npxid-r313",
+      },
+      {
+        label: "MagicBricks Brochure",
+        url: "https://www.magicbricks.com/jaypee-greens-imperial-court-brochure-sector-128-noida-pdpid-4d4235303235313135",
+      },
+    ],
+    layouts: [
+      {
+        id: "imperial-3bhk-2607",
+        label: "3BHK + 3T + Servant + Store",
+        category: "3 BHK",
+        sba: 2607,
+        sbaDisplay: "2,539 / 2,607 / 2,655 sq. ft. SBA",
+        areaNote: "2,539 / 2,607 / 2,655 sq. ft. super · 1,783 sq. ft. carpet",
+        carpet: 1783,
+        beds: "3 + Servant",
+        baths: "3",
+        balconies: "2",
+        estMaint: 8342,
+        maintFormula: "2,607 sqft × ₹3.20",
+        semi: [
+          {
+            id: "K38631005",
+            portal: "99acres",
+            rent: 76000,
+            maintIncluded: false,
+            floor: "11th / 33",
+            area: "2,655 sqft",
+            deposit: "Verify",
+            tags: [
+              "Verified On-Site",
+              "North Facing",
+              "Vaastu Compliant",
+              "1 Covered Parking",
+              "Modular Kitchen",
+            ],
+            url: "https://www.99acres.com/3-bhk-bedroom-apartment-flat-for-rent-in-jaypee-greens-imperial-court-sector-128-noida-2655-sqft-r19-spid-K38631005",
+          },
+          {
+            id: "Y92275762",
+            portal: "99acres",
+            rent: 91000,
+            maintIncluded: false,
+            floor: "10th / 32",
+            area: "2,539 sqft",
+            deposit: "₹1.82L",
+            tags: ["Separate Servant Entry", "Vaastu Compliant", "1 Covered Parking"],
+            url: "https://www.99acres.com/3-bhk-bedroom-apartment-flat-for-rent-in-jaypee-greens-imperial-court-sector-128-noida-2539-sqft-spid-Y92275762",
+          },
+        ],
+        furnished: [
+          {
+            id: "B95048598",
+            portal: "99acres",
+            rent: 120000,
+            maintIncluded: false,
+            floor: "Verify",
+            area: "2,650 sqft",
+            deposit: "₹2.40L",
+            tags: [
+              "Verified On-Site",
+              "East Facing",
+              "Private Garden",
+              "Recently Renovated",
+            ],
+            url: "https://www.99acres.com/3-bhk-bedroom-apartment-flat-for-rent-in-jaypee-greens-imperial-court-sector-128-noida-2650-sqft-spid-B95048598",
+          },
+        ],
+        auditNote:
+          "1 additional 99acres unit (spid-R93335736, 2,700 sqft @ ₹80,000/mo) excluded from price ranges because its snippet omitted Semi vs. Fully Furnished status.",
+      },
+      {
+        id: "imperial-3bhk-3255",
+        label: "3BHK + 3T + Study + Servant (Garden)",
+        category: "3 BHK",
+        sba: 3255,
+        sbaDisplay: "3,255 sq. ft. SBA",
+        areaNote: "3,255 sq. ft. super area (Garden unit)",
+        carpet: null,
+        beds: "3 + Study + Servant",
+        baths: "3",
+        balconies: "1 + Private Garden",
+        estMaint: 10416,
+        maintFormula: "3,255 sqft × ₹3.20",
+        semi: [
+          {
+            id: "Q95500944",
+            portal: "99acres",
+            rent: 80000,
+            maintIncluded: false,
+            floor: "Ground / 34",
+            area: "3,255 sqft",
+            deposit: "₹1.60L",
+            tags: [
+              "Private Garden",
+              "2 Sides Open",
+              "North-East Facing",
+              "Recently Renovated",
+              "Marble Flooring",
+            ],
+            url: "https://www.99acres.com/3-bhk-bedroom-apartment-flat-for-rent-in-jaypee-greens-imperial-court-sector-128-noida-3255-sqft-spid-Q95500944",
+          },
+        ],
+        furnished: [],
+      },
+    ],
+  },
+  {
+    id: "jaypee-pavilion-heights",
+    name: "Jaypee Greens Pavilion Heights",
+    sector: "Sector 128, Noida",
+    zone: "Noida Expressway",
+    distance: "~9 km",
+    commuteText: "15–18 mins (~9 km)",
+    commuteMid: 17,
+    metro: "Sec 83 Aqua (~3.5 km) / Okhla Bird Sanctuary (~6 km)",
+    maintRate: 3.2,
+    maintNote: "~₹3.20/sq.ft. (Wish Town CAM; ~₹4.7k–₹6.3k/mo)",
+    dgAcBackup: true,
+    dgNote: "Yes (Full DG backup; high Wish Town tariff ~₹22–₹26/unit)",
+    strengths: [
+      "Closer to Sector 18 (~15–18 mins Expressway) than Sec 133/134 with golf-course & 453-acre green views",
+      "Pavilion Arcade & Imperial Arcade retail within walking distance for daily groceries",
+      "Generous 3BHK sizes (1,650–1,967 sq. ft.) with 3 washrooms & two-side-open ventilation",
+    ],
+    watchOuts: [
+      "Residents report high maintenance bills, occasional faulty lifts & slow Jaypee FMG response",
+      "Skymark / Sector 128 underpass bottlenecks during peak hours",
+      "3BHK rents run notably higher than Kosmos/Kensington (₹47k–₹65k base)",
+    ],
+    pdfs: [
+      {
+        label: "Pavilion Heights Brochure PDF",
+        url: "https://files.propertywala.com/pdf/b/jaypee-greens-pavilion-heights-noida.J536611908.pdf",
+      },
+    ],
+    cadLinks: [
+      {
+        label: "MagicBricks CAD",
+        url: "https://www.magicbricks.com/jaypee-pavilion-heights-floor-plan-sector-128-noida-pdpid-4d4235303231353236",
+      },
+      {
+        label: "NoBroker Floor Plans",
+        url: "https://www.nobroker.in/jaypee-greens-pavilion-heights-sector-128_noida-prjt-8a9fc389886b9baa01886bc6441318ab/floor-plan",
+      },
+    ],
+    layouts: [
+      {
+        id: "pavilion-25bhk-1460",
+        label: "2BHK + Study / Large 2.5 BHK",
+        category: "2.5 BHK",
+        sba: 1460,
+        sbaDisplay: "1,460–1,485 sq. ft. SBA (std 2BHK: 1,240–1,250 sqft)",
+        areaNote: "1,460–1,485 sq. ft. super (std 2BHK: 1,240–1,250 sqft)",
+        carpet: null,
+        beds: "2 + Study",
+        baths: "2",
+        balconies: "2",
+        estMaint: 4672,
+        maintFormula: "1,460 sqft × ₹3.20",
+        semi: [
+          {
+            id: "X94735484",
+            portal: "99acres",
+            rent: 32000,
+            maintIncluded: false,
+            floor: "Verify",
+            area: "1,460 sqft",
+            deposit: "₹64,000",
+            tags: ["North-East Facing", "Vaastu Compliant"],
+            url: "https://www.99acres.com/2-bhk-bedroom-apartment-flat-for-rent-in-jaypee-greens-pavilion-heights-sector-128-noida-1460-sqft-spid-X94735484",
+          },
+        ],
+        furnished: [],
+      },
+      {
+        id: "pavilion-3bhk-1650",
+        label: "3BHK + 3T (Compact)",
+        category: "3 BHK",
+        sba: 1650,
+        sbaDisplay: "1,650 / 1,675 sq. ft. SBA",
+        areaNote: "1,650 / 1,675 sq. ft. super · 1,040 sq. ft. carpet",
+        carpet: 1040,
+        beds: "3",
+        baths: "3",
+        balconies: "2",
+        estMaint: 5280,
+        maintFormula: "1,650 sqft × ₹3.20",
+        semi: [],
+        furnished: [],
+      },
+      {
+        id: "pavilion-3bhk-1967",
+        label: "3BHK + 3T + Servant / Utility",
+        category: "3 BHK",
+        sba: 1967,
+        sbaDisplay: "1,912 / 1,935 / 1,967 sq. ft. SBA",
+        areaNote: "1,912 / 1,935 / 1,967 sq. ft. super area",
+        carpet: null,
+        beds: "3 + Servant",
+        baths: "3",
+        balconies: "2",
+        estMaint: 6294,
+        maintFormula: "1,967 sqft × ₹3.20",
+        semi: [
+          {
+            id: "V94356216",
+            portal: "99acres",
+            rent: 47000,
+            maintIncluded: false,
+            floor: "1st / 17",
+            area: "1,967 sqft",
+            deposit: "₹50,000",
+            tags: ["Low Deposit (₹50k)"],
+            url: "https://www.99acres.com/3-bhk-bedroom-apartment-flat-for-rent-in-jaypee-greens-pavilion-heights-sector-128-noida-1967-sqft-spid-V94356216",
+          },
+        ],
+        furnished: [
+          {
+            id: "C94859188",
+            portal: "99acres",
+            rent: 65000,
+            maintIncluded: false,
+            floor: "Verify",
+            area: "1,967 sqft",
+            deposit: "₹1.30L",
+            tags: ["Verified On-Site", "Modular Kitchen"],
+            url: "https://www.99acres.com/3-bhk-bedroom-apartment-flat-for-rent-in-jaypee-greens-pavilion-heights-sector-128-noida-1967-sqft-spid-C94859188",
+          },
+        ],
+        auditNote:
+          "1 additional 99acres unit (spid-S94433656, 1,912 sqft @ ₹45,000/mo Negotiable, Verified On-Site) excluded from price ranges because its snippet omitted Semi vs. Fully Furnished status.",
+      },
+    ],
+  },
+  {
+    id: "jaypee-klassic",
+    name: "Jaypee Greens Klassic",
+    sector: "Sector 134",
+    zone: "Noida Expressway",
+    distance: "~11.5–12 km",
+    commuteText: "15–25 mins (Signal-free Expy)",
+    commuteMid: 20,
+    metro: "Sector 137 Aqua Line (~4 km; ~10m ride)",
+    maintRate: 3.05,
+    maintNote: "~₹3.05/sq.ft. (Jaypee Wish Town CAM ~₹3.0–₹3.2/sq.ft.)",
+    dgAcBackup: true,
+    dgNote: "Full DG backup incl. ACs (~₹22–₹26/unit prepaid dual-meter tariff)",
+    strengths: [
+      "Immediate walking access to Klassic Arcade shops (groceries, chemists, daily needs)",
+      "Spacious 3BHK floor plates (1,500–1,763 sqft) with 3–4 washrooms & optional servant room",
+      "Signal-free 15–25 min Expressway ride to Sector 18 + 5 mins to Jaypee/Max Hospital",
+      "Full DG power backup supporting ACs & ~75% landscaped open green spaces",
+    ],
+    watchOuts: [
+      "Steep Jaypee prepaid dual-meter DG tariff (~₹22–₹26/unit) & contested Suraksha SAM levy",
+      "Bureaucratic facility management (FMG); swimming pool & club maintenance complaints",
+      "Weak last-mile auto/e-rickshaw availability outside gate (~4 km to Sec 137 Metro)",
+    ],
+    pdfs: [
+      {
+        label: "Wish Town Klassic Brochure PDF",
+        url: "https://d1uczv4l7tlcpy.cloudfront.net/admin/public/images/brochure/1727765660_brochure.pdf",
+      },
+      {
+        label: "Klassic Unit Areas Info Pack PDF",
+        url: "http://www.jaypeegreens.com/resourcecontent/klassic_9463.pdf",
+      },
+    ],
+    cadLinks: [
+      {
+        label: "MagicBricks CAD",
+        url: "https://www.magicbricks.com/jaypee-klassic-floor-plan-sector-134-noida-pdpid-4d4235303231353035",
+      },
+      {
+        label: "99acres Klassic A CAD",
+        url: "https://www.99acres.com/jaypee-greens-klassic-a-floor-plan-sector-134-noida-npxid-r430205",
+      },
+      {
+        label: "99acres Klassic Heights CAD",
+        url: "https://www.99acres.com/jaypee-greens-klassic-heights-floor-plan-sector-134-noida-npxid-r451",
+      },
+    ],
+    layouts: [
+      {
+        id: "klassic-25bhk-1245",
+        label: "2BHK + Study + 2T (2.5 BHK)",
+        category: "2.5 BHK",
+        sba: 1245,
+        sbaDisplay: "1,245 – 1,270 sq. ft.",
+        areaNote: "1,245 – 1,270 sq. ft. super · 1,050 sq. ft. carpet",
+        carpet: 1050,
+        beds: "2 + Study",
+        baths: "2",
+        balconies: "2",
+        estMaint: 3797,
+        maintFormula: "1,245 sqft × ₹3.05",
+        semi: [],
+        furnished: [],
+        auditNote:
+          "Direct listing spid-Q95652294 (1,245 sqft, 10th flr, Semi-Furnished, ₹26,000 deposit) omitted its monthly rent in the indexed snippet, so left strictly empty per Empty-Over-Fake rule.",
+      },
+      {
+        id: "klassic-3bhk-1560",
+        label: "3BHK + 3T (Standard)",
+        category: "3 BHK",
+        sba: 1560,
+        sbaDisplay: "1,480–1,565 sq. ft. (Portal: 1,500–1,571 sq. ft.)",
+        areaNote: "1,480–1,565 sq. ft. super (Portal: 1,500–1,571 sq. ft.) · 1,400 sq. ft. carpet",
+        carpet: 1400,
+        beds: "3",
+        baths: "3",
+        balconies: "2",
+        estMaint: 4758,
+        maintFormula: "1,560 sqft × ₹3.05",
+        semi: [
+          {
+            id: "X95429876",
+            portal: "99acres",
+            rent: 27000,
+            maintIncluded: false,
+            customMaint: 4758,
+            floor: "Standard",
+            area: "1,560 sqft",
+            deposit: "₹27,000 (1 mo)",
+            tags: ["Modular Kitchen", "Chimney", "Wardrobe", "Geyser", "Family"],
+            url: "https://www.99acres.com/3-bhk-bedroom-apartment-flat-for-rent-in-jaypee-greens-klassic-sector-134-noida-1560-sqft-spid-X95429876",
+          },
+        ],
+        furnished: [
+          {
+            id: "O95998766",
+            portal: "99acres",
+            rent: 25000,
+            maintIncluded: false,
+            customMaint: 4575,
+            floor: "8th of 15",
+            area: "1,500 sqft",
+            deposit: "Not listed",
+            tags: ["Owner Listed", "Furnished", "3 Baths", "1 Balcony"],
+            url: "https://www.99acres.com/3-bhk-bedroom-apartment-flat-for-rent-in-jaypee-greens-klassic-sector-134-noida-1500-sqft-spid-O95998766",
+          },
+          {
+            id: "I91544722",
+            portal: "99acres",
+            rent: 42000,
+            maintIncluded: false,
+            customMaint: 4773,
+            floor: "1st of 16",
+            area: "1,565 sqft (1,400 carpet)",
+            deposit: "₹84,000 (2 mos)",
+            tags: [
+              "Verified On-Site",
+              "Negotiable",
+              "North-East Facing",
+              "Recently Renovated",
+              "1 Covered + 1 Open Parking",
+            ],
+            url: "https://www.99acres.com/3-bhk-bedroom-apartment-flat-for-rent-in-jaypee-greens-klassic-sector-134-noida-1565-sqft-spid-I91544722",
+          },
+          {
+            id: "I94665372",
+            portal: "99acres",
+            rent: 42000,
+            maintIncluded: false,
+            customMaint: 4792,
+            floor: "15th of 17",
+            area: "1,571 sqft",
+            deposit: "₹84,000 (2 mos)",
+            tags: ["Negotiable", "Furnished", "High Floor"],
+            url: "https://www.99acres.com/3-bhk-bedroom-apartment-flat-for-rent-in-jaypee-greens-klassic-sector-134-noida-1571-sqft-spid-I94665372",
+          },
+          {
+            id: "Q95058770",
+            portal: "99acres",
+            rent: 58000,
+            maintIncluded: false,
+            customMaint: 4773,
+            floor: "2nd flr",
+            area: "1,565 sqft",
+            deposit: "Not listed",
+            tags: ["Furnished"],
+            url: "https://www.99acres.com/3-bhk-bedroom-apartment-flat-for-rent-in-jaypee-greens-klassic-sector-134-noida-1565-sqft-spid-Q95058770",
+          },
+        ],
+      },
+      {
+        id: "klassic-3bhk-1763",
+        label: "3BHK + 4T + Servant (Large / Heights)",
+        category: "3 BHK",
+        sba: 1763,
+        sbaDisplay: "1,670 – 1,763 sq. ft. (Brochure: 1,711 sq. ft.)",
+        areaNote: "1,670 – 1,763 sq. ft. super (Brochure: 1,711 sq. ft.)",
+        carpet: null,
+        beds: "3 + Servant",
+        baths: "4",
+        balconies: "3",
+        estMaint: 5377,
+        maintFormula: "1,763 sqft × ₹3.05",
+        semi: [
+          {
+            id: "B95353322",
+            portal: "99acres",
+            rent: 31000,
+            maintIncluded: false,
+            customMaint: 5377,
+            floor: "11th of 20",
+            area: "1,763 sqft",
+            deposit: "₹31,000 (1 mo)",
+            tags: [
+              "Recently Renovated",
+              "Vaastu Compliant",
+              "Separate Servant Entry",
+              "Modular Kitchen",
+              "1 Covered Parking",
+            ],
+            url: "https://www.99acres.com/3-bhk-bedroom-apartment-flat-for-rent-in-jaypee-greens-klassic-sector-134-noida-1763-sqft-spid-B95353322",
+          },
+        ],
+        furnished: [],
+        auditNote:
+          "Direct listing spid-Q96084288 (1,670 sqft, 7th of 12, Semi-Furnished, 3BHK+Servant, ₹30,000 deposit) omitted its monthly rent in the indexed snippet, so excluded from range computation.",
+      },
+      {
+        id: "klassic-3bhk-duplex",
+        label: "3BHK + 3T Duplex",
+        category: "3 BHK",
+        sba: 1450,
+        sbaDisplay: "~1,450 sq. ft. SBA (1,095 sq. ft. Carpet)",
+        areaNote: "~1,450 sq. ft. super · 1,095 sq. ft. carpet",
+        carpet: 1095,
+        beds: "3",
+        baths: "3",
+        balconies: "2",
+        estMaint: 4423,
+        maintFormula: "1,450 sqft × ₹3.05",
+        semi: [
+          {
+            id: "U95126366",
+            portal: "99acres",
+            rent: 30000,
+            maintIncluded: false,
+            customMaint: 4423,
+            floor: "8th of 12",
+            area: "1,095 sqft Carpet",
+            deposit: "₹30,000 (1 mo)",
+            tags: [
+              "Verified On-Site",
+              "East Facing",
+              "Recently Renovated",
+              "Duplex",
+              "1 Covered Parking",
+              "Full Power Backup",
+            ],
+            url: "https://www.99acres.com/3-bhk-bedroom-apartment-flat-for-rent-in-jaypee-greens-klassic-sector-134-noida-1095-sqft-spid-U95126366",
+          },
+        ],
+        furnished: [],
+      },
+    ],
+  },
 ];
 
 // Flat lookup array (each entry holds layout + parent society reference)
@@ -2165,7 +2663,9 @@ function RentCommuteRadar({
   const minY = 20000;
   const maxY = useMemo(() => {
     const highest = plotted.reduce((m, p) => Math.max(m, p.metrics.maxAllIn), 60000);
-    return highest > 65000 ? 85000 : 65000;
+    if (highest > 95000) return 135000;
+    if (highest > 65000) return 95000;
+    return 65000;
   }, [plotted]);
 
   const sx = (mins) => pad.left + ((mins - minX) / (maxX - minX)) * plotW;
@@ -2174,8 +2674,10 @@ function RentCommuteRadar({
 
   const xTicks = [15, 20, 25, 30, 35];
   const yTicks =
-    maxY > 65000
-      ? [20000, 35000, 50000, 65000, 80000, 85000]
+    maxY > 95000
+      ? [20000, 45000, 70000, 95000, 120000, 135000]
+      : maxY > 65000
+      ? [20000, 35000, 50000, 65000, 80000, 95000]
       : [20000, 30000, 40000, 50000, 60000, 65000];
   const tierLabel = activeTier === "semi" ? "Semi-Furnished" : "Fully Furnished";
 
@@ -3548,7 +4050,7 @@ export default function App() {
   const [zoneFilter, setZoneFilter] = useState("All Zones");
   const [configFilter, setConfigFilter] = useState("All Configs");
   const [activeTier, setActiveTier] = useState("semi"); // 'semi' | 'furnished'
-  const [maxBudget, setMaxBudget] = useState(70000);
+  const [maxBudget, setMaxBudget] = useState(135000);
   const [includeEmpty, setIncludeEmpty] = useState(true);
   const [dgAcOnly, setDgAcOnly] = useState(false);
 
@@ -3883,7 +4385,7 @@ export default function App() {
                   Noida & GNW Rental Intelligence
                 </h1>
                 <p className="text-xs text-slate-500 mt-0.5">
-                  3-Adult Family Shortlist · Commute to Sector 18 (Wave One) · Complete Verified Dataset (13 Societies, 43 Plans)
+                  3-Adult Family Shortlist · Commute to Sector 18 (Wave One) · Complete Verified Dataset ({SOCIETIES.length} Societies, {ALL_LAYOUT_ENTRIES.length} Plans)
                 </p>
               </div>
             </div>
@@ -4035,7 +4537,7 @@ export default function App() {
                 <input
                   type="range"
                   min="25000"
-                  max="85000"
+                  max="135000"
                   step="1000"
                   value={maxBudget}
                   onChange={(e) => setMaxBudget(Number(e.target.value))}
